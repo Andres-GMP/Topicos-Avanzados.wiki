@@ -5,11 +5,13 @@
     <div align="center">
           <img src="https://user-images.githubusercontent.com/92224971/144763609-600759ae-99df-4094-82d0-4d8f7b03d4af.png" width="80" height="80" />
 <br>
+</div>
 
-# TECNOLOGICO NACIONAL DE MEXICO
+TECNOLOGICO NACIONAL DE MEXICO
 
-## Instituto tecnológico de Ensenada 
-## Advanced Programing Topic's 
+Instituto tecnológico de Ensenada 
+
+Advanced Programing Topic's 
 Teacher: Xenia Padilla Madrid
 
 Alumn: Andrés González Martínez
