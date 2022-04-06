@@ -59,4 +59,16 @@
 > 2. `reject`
 > 3. `resolve`
 > 4. `.then`
-> 1. `.catch`
+> 5. `.catch`
+> 6. `Pending`, `Fullfiled` & `Rejected`
+* ### Uso de `querySelector()`
+> 1. `addEventListener`
+> 2. `Notification`
+* ### Uso de `async` & `await`
+> 1. `all.`
+> 2. `setTimeout`
+* ### Uso de API `fetch` & `.json`
+> 1. Ejemplo "1.json"
+Documento _app.js_ muestra el uso de `indexOf`, `charAt`, `.length`
+
+NOTA: __Para ejecutar cada uno de los archivos y ver su funcionamiento se uso la consola del navegador con el archivo `index.html` está conectado a el archivo .js a través de su `<scrip src = "">` solo hace falta cambiar la ruta para ver los ejemplos__
