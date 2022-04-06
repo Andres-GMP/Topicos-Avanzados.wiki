@@ -1,6 +1,6 @@
 ## Contenido:
 
- * ### Operadores básicos [1.js](JavaScript/js/01.js)
+ * ### Operadores básicos [1.js](https://github.com/Andres-GMP/Topicos-Avanzados/blob/main/JavaScript/js/01.js)
  * ### Operaciones aritméticas con `window.Math`
  * ### Orden de operaciones
  * ### Concatenación
