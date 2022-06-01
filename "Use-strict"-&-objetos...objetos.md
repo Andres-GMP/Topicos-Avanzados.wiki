@@ -1,0 +1,1 @@
+El _"use strict"_ para objetos y colocar
