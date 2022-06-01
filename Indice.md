@@ -5,20 +5,20 @@
  * ### Orden de operaciones [3.js](https://github.com/Andres-GMP/Topicos-Avanzados/blob/main/JavaScript/js/03.js)
  * ### Concatenación [4.js](https://github.com/Andres-GMP/Topicos-Avanzados/blob/main/JavaScript/js/04.js)
  > 1. backticks
-*  ### Objetos en JavaScript & destructuring [4.js](https://github.com/Andres-GMP/Topicos-Avanzados/blob/main/JavaScript/js/04.js)
-*  ### Objetos JavaScript [5.js](https://github.com/Andres-GMP/Topicos-Avanzados/blob/main/JavaScript/js/05.js)
+*  ### Objetos en JavaScript & destructuring [5.js](https://github.com/Andres-GMP/Topicos-Avanzados/blob/main/JavaScript/js/05.js)
+*  ### Objetos JavaScript [6.js](https://github.com/Andres-GMP/Topicos-Avanzados/blob/main/JavaScript/js/06.js)
  > 1. `freeze`
  > 2. `delete`
  > 3. `seal`
-*  ### `"Use strict"` & objetos...objetos [6.js](https://github.com/Andres-GMP/Topicos-Avanzados/blob/main/JavaScript/js/06.js)
-*  ### Arreglos [7.js](https://github.com/Andres-GMP/Topicos-Avanzados/blob/main/JavaScript/js/07.js)
+*  ### `"Use strict"` & objetos...objetos [7.js](https://github.com/Andres-GMP/Topicos-Avanzados/blob/main/JavaScript/js/07.js)
+*  ### Arreglos [8.js](https://github.com/Andres-GMP/Topicos-Avanzados/blob/main/JavaScript/js/08.js)
  > 1. `ForEach`
  > 2. `unshift`
  > 3. `pop`
  > 4. `push`
  > 5. `splice`
  > 6. `table`
-*  ### Arreglo con objetos [8.js](https://github.com/Andres-GMP/Topicos-Avanzados/blob/main/JavaScript/js/08.js)
+*  ### Arreglo con objetos [9.js](https://github.com/Andres-GMP/Topicos-Avanzados/blob/main/JavaScript/js/09.js)
  > 1. `includes`
  > 2. `some`
  > 3. `reduce`
