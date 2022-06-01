@@ -1,0 +1,2 @@
+La concatenación ayuda a unir partes de código, ya sea un string o números sin necesidad de realizar más que poner uno seguido del otro.
+Lo interesante aquí es el uso de _backticks_ para esto es necesario usar este [ ` ] carácter especial al principio y final de los elementos que se desean concatenar, para llamar una variable se usa [ $ ].
