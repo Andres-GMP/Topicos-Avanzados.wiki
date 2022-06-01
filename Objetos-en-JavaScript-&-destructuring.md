@@ -1,0 +1,1 @@
+Los objetos en Js son con `{ }` para acceder a un dato por propiedad se pone el punto antes del nombre de la propiedad que se desea acceder. Otra manera es hacer _destructuring_ la manera de esto es ` const {nombre, apellido} = persona ` y para acceder a estos datos solo tienes que ingresar la propiedad.
